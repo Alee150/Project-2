@@ -1,0 +1,179 @@
+<?php include 'header.php';?>
+<main class="main">
+
+    <!-- Carousel Start -->
+ <div id="home"></div>
+<div class="owl-carousel-item position-relative">
+  <img class="img-fluid w-100" src="img/g6 - Copy.jpeg" style="height: 600px; width: 100%;" alt="">
+  
+  <!-- Overlay with lower z-index -->
+  <div class="overlay-blue" style="z-index: 1;"></div>
+
+  <!-- Content with higher z-index -->
+  <div class="position-absolute top-0 start-0 w-100 h-100 d-flex align-items-center" style="z-index: 2;">
+    <div class="container">
+      <div class="row justify-content-start">
+        <div class="col-10 col-lg-8">
+          <h1 class="display-2 text-white animated slideInDown mb-4">
+           "Early Years Education"
+          </h1>
+          <p style="color: white;">
+           <a href="index.php">Home > </a>   Early Years Education
+          </p>
+
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- Carousel End -->
+        <!-- scholarship -->
+         <style>
+            .gradient-box {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border-radius: 20px;
+    padding: 30px;
+    color: white;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    border: 3px solid rgba(255, 255, 255, 0.1);
+    margin: 20px 0;
+    position: relative;
+    overflow: hidden;
+}
+
+.gradient-box::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: linear-gradient(
+        45deg,
+        transparent,
+        rgba(255, 255, 255, 0.1),
+        transparent
+    );
+    transform: rotate(45deg);
+    pointer-events: none;
+}
+
+.gradient-box pre {
+    background: rgba(0, 0, 0, 0.3);
+    border-radius: 10px;
+    padding: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    overflow-x: auto;
+    margin: 15px 0;
+}
+
+.gradient-box code {
+    color: #f8f9fa;
+    font-family: 'Courier New', monospace;
+    font-size: 14px;
+}
+
+.gradient-box h3 {
+    margin-top: 0;
+    font-size: 1.5rem;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.gradient-box p {
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+         </style>
+       <div class="gradient-box">
+
+       
+        <div class="scholarship pt-120">
+            <div class="container">
+                <div class="scholarship-content">
+                    <div class="scholarship-img">
+                        <img src="assets/img/banner2.png" alt="">
+                    </div>
+                    <div class="my-4">
+                        <h3 class="mb-2" style="display: flex;justify-content: center;color: rgb(0, 0, 0); text-decoration: underline;">Early Childhood Education</h3> <br>
+                        <p style="text-align: center;color: rgb(255, 255, 255);font-size: 20px;">At KidZone Grammar School, we believe the early years are the most crucial for setting the foundation for lifelong learning and development. Our Early Childhood Education program is designed to nurture each child’s innate curiosity, foster a love for discovery, and build essential skills in a supportive, stimulating, and joyful environment.</p>
+                    </div> <hr>
+                    <div class="mb-4">
+                        <h3 class="mb-5" style="display: flex;justify-content: center;color: rgb(0, 0, 0);text-decoration: underline;">Our Philosophy Learning Through Play</h3>
+                        <p style="text-align: center;color: rgb(255, 255, 255);font-size: 20px;">
+                            We implement a comprehensive, play-based curriculum that recognizes children as competent, capable, and curious learners. We focus on holistic development, ensuring growth across all key areas:
+                        </p>
+                        <br>
+                        <div class="container">
+                        <div class="row">
+                            <div class="col-lg-4">
+                                <div class="scholarship-item">
+                                    <h4 style="color: black;">Cognitive Development</h4>
+                                    <p>
+                                        Encouraging problem-solving, critical thinking, and early literacy and numeracy skills.
+                                    </p>
+                                </div>
+                            </div>
+                            <div class="col-lg-4">
+                                <div class="scholarship-item">
+                                    <h4 style="color: black;">Social and Emotional Growth:</h4>
+                                    <p>
+                                       Nurturing empathy, communication, self-regulation, and collaborative skills to build positive relationships.
+                                    </p>
+                                </div>
+                            </div>
+                            <div class="col-lg-4">
+                                <div class="scholarship-item">
+                                    <h4 style="color: black;">Physical Development</h4>
+                                    <p>
+                                        Promoting gross and fine motor skills through active play, movement, and hands-on activities. 
+                                    </p>
+                                </div>
+                                </div>
+                            </div>
+                        </div>
+                        </div>
+                    </div>
+                </div>
+            </div> <hr>
+                    <!-- scholarship details -->
+        <div class="campus-life-details pb-80">
+            <div class="container">
+                <div class="details-wrapper">
+                    <div class="row">
+                        <div class="col-lg-6">
+                            <div class="details-item">
+                                <h3 class="mb-3" style="color: black;text-align:center;text-decoration: underline;">Guidance and Advice</h3>
+                                <p>
+                                   At KidZone Grammar School, we understand that the early years (birth to age 8) are the most critical period for a child's brain development and overall foundation. Our Early Childhood Education program is dedicated to creating a vibrant, nurturing, and secure environment where every child can grow confidently and happily.
+                                        <br><br>
+                                Our approach goes beyond basic instruction, focusing on the holistic development of the child—academically, socially, emotionally, and physically. We aim to transform natural curiosity into a lifelong passion for discovery.
+                                </p>
+                                <a href="https://wa.me/923009214974?text=Hi%20Kidszone%20Grammar%20School%2C%20I%20want%20more%20information%20about%20admissions" class="btn btn-primary rounded-pill px-3 d-none d-lg-block" style="background-color: #4B7A98; border-color: #4B7A98;"> Apply Now <i class="fa fa-arrow-right ms-3"></i></a>
+                            </div>
+                        </div>
+                        <div class="col-lg-6">
+                            <div class="details-item">
+                                <h3 class="mb-3" style="color: black;text-align: center;text-decoration: underline;">Requirements</h3>
+                                <p>
+                                    To ensure a smooth admission process for your child in our Early Childhood Education program, please prepare and submit the following documents and fulfill the age criteria: 
+                                </p>
+                                <ul class="content-list mt-2">
+                                    <li><i class="fas fa-check-circle"></i>Age Eligibility: The child must meet the minimum age requirement for the specific grade level (e.g., 3+ years for Nursery, 4+ years for KG).</li>
+                                    <li><i class="fas fa-check-circle"></i>Completed Application Form: A fully and accurately filled Kidszone Grammar School Admission Form.</li>
+                                    <li><i class="fas fa-check-circle"></i>Official Birth Certificate: A certified photocopy of the child’s NADRA Birth Certificate or B-Form.</li>
+                                    <li><i class="fas fa-check-circle"></i>Parent/Guardian ID: Photocopies of the CNIC (Computerized National Identity Card) of both parents/guardians.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- scholarship details end -->
+        </div>
+        <!-- scholarship end -->
+
+
+
+    </main>
+<?php include 'footer.php';?>

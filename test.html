@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .admission-step {
+    background: white;
+    transition: transform 0.3s;
+    height: 100%;
+}
+
+.admission-step:hover {
+    transform: translateY(-5px);
+}
+
+.activity-card {
+    background: white;
+    transition: transform 0.3s;
+}
+
+.activity-card:hover {
+    transform: translateY(-5px);
+}
+
+.step-number {
+    font-weight: bold;
+}
+    </style>
+    <!-- Bootstrap 5 CSS -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<!-- Bootstrap 5 JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- Font Awesome (Icons ke liye) -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+<!-- Animate.css (Animation ke liye) -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+</head>
+<body>
+
+ <!-- Extracurricular Activities Start -->
+<section class="container-xxl py-5 bg-light">
+    <div class="container">
+        <div class="text-center wow fadeInUp" data-wow-delay="0.1s">
+            <h1 class="mb-4">Beyond the Classroom</h1>
+            <p class="mb-5">We believe in holistic development through diverse activities that build confidence, creativity, and character</p>
+        </div>
+        
+        <div class="row g-4">
+            <!-- Sports -->
+            <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.1s">
+                <div class="activity-card text-center rounded overflow-hidden shadow">
+                    <div class="activity-img" style="height: 200px; background: #1a5276; display: flex; align-items: center; justify-content: center; color: white;">
+                        <i class="fa fa-3x fa-futbol"></i>
+                    </div>
+                    <div class="p-4">
+                        <h5>Sports & Athletics</h5>
+                        <p>Cricket, Football, Basketball, Badminton, Table Tennis, Annual Sports Day</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Arts -->
+            <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.2s">
+                <div class="activity-card text-center rounded overflow-hidden shadow">
+                    <div class="activity-img" style="height: 200px; background: #27ae60; display: flex; align-items: center; justify-content: center; color: white;">
+                        <i class="fa fa-3x fa-palette"></i>
+                    </div>
+                    <div class="p-4">
+                        <h5>Arts & Creativity</h5>
+                        <p>Drawing, Painting, Calligraphy, Pottery, Crafts, Annual Art Exhibition</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Performing Arts -->
+            <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.3s">
+                <div class="activity-card text-center rounded overflow-hidden shadow">
+                    <div class="activity-img" style="height: 200px; background: #e74c3c; display: flex; align-items: center; justify-content: center; color: white;">
+                        <i class="fa fa-3x fa-music"></i>
+                    </div>
+                    <div class="p-4">
+                        <h5>Performing Arts</h5>
+                        <p>Music, Drama, Dance, Debates, School Band, Annual Cultural Festival</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Clubs -->
+            <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.4s">
+                <div class="activity-card text-center rounded overflow-hidden shadow">
+                    <div class="activity-img" style="height: 200px; background: #f39c12; display: flex; align-items: center; justify-content: center; color: white;">
+                        <i class="fa fa-3x fa-users"></i>
+                    </div>
+                    <div class="p-4">
+                        <h5>Clubs & Societies</h5>
+                        <p>Science Club, IT Club, Literary Society, Environmental Club, Quiz Club</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Islamic Activities -->
+            <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.5s">
+                <div class="activity-card text-center rounded overflow-hidden shadow">
+                    <div class="activity-img" style="height: 200px; background: #9b59b6; display: flex; align-items: center; justify-content: center; color: white;">
+                        <i class="fa fa-3x fa-book"></i>
+                    </div>
+                    <div class="p-4">
+                        <h5>Islamic Studies</h5>
+                        <p>Quran Recitation, Nazra, Islamic Etiquette, Seerah Studies, Naat Competition</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- STEM -->
+            <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.6s">
+                <div class="activity-card text-center rounded overflow-hidden shadow">
+                    <div class="activity-img" style="height: 200px; background: #34495e; display: flex; align-items: center; justify-content: center; color: white;">
+                        <i class="fa fa-3x fa-flask"></i>
+                    </div>
+                    <div class="p-4">
+                        <h5>STEM Activities</h5>
+                        <p>Robotics, Science Fair, Coding, Math Olympiad, STEM Projects</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- Extracurricular Activities End -->
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Comic Sans MS', cursive, sans-serif;
+        }
+
+        body {
+            background-color: #f0f9ff;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        header {
+            background: linear-gradient(135deg, #4e54c8, #8f94fb);
+            color: white;
+            padding: 30px 0;
+            text-align: center;
+            border-radius: 0 0 20px 20px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 15px;
+        }
+
+        .logo-icon {
+            font-size: 40px;
+            margin-right: 15px;
+        }
+
+        h1 {
+            font-size: 2.8rem;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+            margin-bottom: 10px;
+        }
+
+        .tagline {
+            font-size: 1.4rem;
+            font-weight: normal;
+            margin-bottom: 20px;
+        }
+
+        .about-intro {
+            background-color: white;
+            padding: 40px;
+            border-radius: 20px;
+            margin: 30px 0;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            text-align: center;
+        }
+
+        .about-intro h2 {
+            color: #4e54c8;
+            margin-bottom: 20px;
+            font-size: 2.2rem;
+        }
+
+        .about-intro p {
+            font-size: 1.2rem;
+            margin-bottom: 20px;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .features {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            margin: 40px 0;
+        }
+
+        .feature-card {
+            flex-basis: 30%;
+            background: white;
+            padding: 25px;
+            border-radius: 15px;
+            margin-bottom: 25px;
+            text-align: center;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+            transition: transform 0.3s ease;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .feature-icon {
+            font-size: 40px;
+            color: #4e54c8;
+            margin-bottom: 15px;
+        }
+
+        .feature-card h3 {
+            color: #4e54c8;
+            margin-bottom: 15px;
+            font-size: 1.5rem;
+        }
+
+        .mission-vision {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            margin: 40px 0;
+        }
+
+        .mission, .vision {
+            flex-basis: 48%;
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            margin-bottom: 25px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+        }
+
+        .mission h2, .vision h2 {
+            color: #4e54c8;
+            margin-bottom: 20px;
+            font-size: 1.8rem;
+            display: flex;
+            align-items: center;
+        }
+
+        .mission h2:before, .vision h2:before {
+            content: "★";
+            margin-right: 10px;
+            font-size: 1.5rem;
+        }
+
+        .team-section {
+            background: white;
+            padding: 40px;
+            border-radius: 20px;
+            margin: 40px 0;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+        }
+
+        .team-section h2 {
+            color: #4e54c8;
+            text-align: center;
+            margin-bottom: 30px;
+            font-size: 2.2rem;
+        }
+
+        .team-members {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+        }
+
+        .team-member {
+            flex-basis: 22%;
+            text-align: center;
+            margin-bottom: 25px;
+        }
+
+        .member-photo {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            background-color: #e0e7ff;
+            margin: 0 auto 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 40px;
+            color: #4e54c8;
+            border: 4px solid #8f94fb;
+        }
+
+        .member-name {
+            font-weight: bold;
+            color: #4e54c8;
+            margin-bottom: 5px;
+        }
+
+        .member-role {
+            color: #666;
+            font-size: 0.9rem;
+        }
+
+        .cta-section {
+            background: linear-gradient(135deg, #4e54c8, #8f94fb);
+            color: white;
+            padding: 50px 0;
+            text-align: center;
+            border-radius: 20px;
+            margin: 40px 0;
+        }
+
+        .cta-section h2 {
+            font-size: 2.2rem;
+            margin-bottom: 20px;
+        }
+
+        .cta-section p {
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .cta-button {
+            display: inline-block;
+            background: white;
+            color: #4e54c8;
+            padding: 15px 40px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.2rem;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+        }
+
+        .cta-button:hover {
+            transform: scale(1.05);
+            box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px 0;
+            color: #666;
+            font-size: 0.9rem;
+        }
+
+        @media (max-width: 768px) {
+            .feature-card, .mission, .vision {
+                flex-basis: 100%;
+            }
+            
+            .team-member {
+                flex-basis: 45%;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .team-member {
+                flex-basis: 100%;
+            }
+            
+            h1 {
+                font-size: 2rem;
+            }
+            
+            .tagline {
+                font-size: 1.1rem;
+            }
+        }
+    </style>
+
+    <header>
+        <div class="container">
+            <div class="logo">
+                <div class="logo-icon">🏫</div>
+                <div>
+                    <h1>KidZone Grammar School</h1>
+                    <p class="tagline">Where Learning is an Adventure!</p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div class="container">
+        <section class="about-intro">
+            <h2>Welcome to Our World of Wonder!</h2>
+            <p>At KidZone Grammar School, we believe that every child is a unique learner with incredible potential. Since our founding in 2005, we've been dedicated to creating an environment where curiosity is celebrated, creativity is nurtured, and every student feels valued.</p>
+            <p>Our vibrant campus is designed to inspire young minds, with colorful classrooms, interactive learning spaces, and plenty of room for play and exploration.</p>
+        </section>
+
+        <section class="features">
+            <div class="feature-card">
+                <div class="feature-icon">🎓</div>
+                <h3>Academic Excellence</h3>
+                <p>Our innovative curriculum challenges students while making learning fun and engaging.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">❤️</div>
+                <h3>Nurturing Environment</h3>
+                <p>We focus on the whole child - their emotional, social, and academic development.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🌍</div>
+                <h3>Global Perspective</h3>
+                <p>We prepare students to be thoughtful citizens of our interconnected world.</p>
+            </div>
+        </section>
+
+        <section class="mission-vision">
+            <div class="mission">
+                <h2>Our Mission</h2>
+                <p>To provide a safe, inclusive, and stimulating learning environment that empowers each student to achieve their personal best. We strive to develop curious, knowledgeable, and caring young individuals who are prepared for the challenges of tomorrow.</p>
+            </div>
+            <div class="vision">
+                <h2>Our Vision</h2>
+                <p>To be the leading grammar school that transforms education by fostering creativity, critical thinking, and character development. We envision a community of lifelong learners who make a positive difference in the world.</p>
+            </div>
+        </section>
+
+        <section class="team-section">
+            <h2>Meet Our Caring Team</h2>
+            <div class="team-members">
+                <div class="team-member">
+                    <div class="member-photo">👩‍🏫</div>
+                    <div class="member-name">Ms. Emily Johnson</div>
+                    <div class="member-role">Principal</div>
+                </div>
+                <div class="team-member">
+                    <div class="member-photo">👨‍🏫</div>
+                    <div class="member-name">Mr. David Chen</div>
+                    <div class="member-role">Head of Academics</div>
+                </div>
+                <div class="team-member">
+                    <div class="member-photo">👩‍🏫</div>
+                    <div class="member-name">Mrs. Sarah Williams</div>
+                    <div class="member-role">Kindergarten Coordinator</div>
+                </div>
+                <div class="team-member">
+                    <div class="member-photo">👨‍🏫</div>
+                    <div class="member-name">Mr. Robert Garcia</div>
+                    <div class="member-role">Student Support Director</div>
+                </div>
+            </div>
+        </section>
+
+        <section class="cta-section">
+            <h2>Ready to Join Our School Family?</h2>
+            <p>We're excited to welcome new students and families to our vibrant learning community. Schedule a tour today to experience the KidZone difference!</p>
+            <a href="#" class="cta-button">Schedule a School Tour</a>
+        </section>
+    </div>
+
+    <footer>
+        <div class="container">
+            <p>KidZone Grammar School • 123 Learning Lane, Education City • (555) 123-4567</p>
+            <p>© 2023 KidZone Grammar School. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>
